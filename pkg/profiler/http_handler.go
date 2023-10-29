@@ -56,6 +56,7 @@ func NewHTTPServer(logger *zap.Logger,
 	return &httpProfilerHandler{
 		srv:        server,
 		muxHandler: muxHandler,
+		cfgSvc:     cfg,
 	}
 }
 

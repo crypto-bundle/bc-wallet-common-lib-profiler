@@ -46,10 +46,10 @@ func NewHTTPServer(logger *zap.Logger,
 	muxHandler := http.NewServeMux()
 
 	server := &http.Server{
-		Addr:         cfg.GetHTTPListenAddress(),
+		Addr:         cfg.GetProfilerHTTPListenAddress(),
 		Handler:      muxHandler,
-		ReadTimeout:  cfg.GetHTTPReadTimeout(),
-		WriteTimeout: cfg.GetHTTPWriteTimeout(),
+		ReadTimeout:  cfg.GetProfilerHTTPReadTimeout(),
+		WriteTimeout: cfg.GetProfilerHTTPWriteTimeout(),
 		ErrorLog:     zap.NewStdLog(logger),
 	}
 

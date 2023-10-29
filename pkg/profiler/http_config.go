@@ -24,15 +24,15 @@ func (c *ProfilerConfig) IsProfilerEnabled() bool {
 	return c.IsEnabled
 }
 
-func (c *ProfilerConfig) GetHTTPListenAddress() string {
+func (c *ProfilerConfig) GetProfilerHTTPListenAddress() string {
 	return fmt.Sprintf("%s:%d", c.Host, c.Port)
 }
 
-func (c *ProfilerConfig) GetHTTPReadTimeout() time.Duration {
+func (c *ProfilerConfig) GetProfilerHTTPReadTimeout() time.Duration {
 	return c.ReadTimeout
 }
 
-func (c *ProfilerConfig) GetHTTPWriteTimeout() time.Duration {
+func (c *ProfilerConfig) GetProfilerHTTPWriteTimeout() time.Duration {
 	return c.WriteTimeout
 }
 

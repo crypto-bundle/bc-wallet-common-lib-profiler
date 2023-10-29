@@ -7,10 +7,9 @@ import (
 type profilerConfigService interface {
 	IsProfilerEnabled() bool
 
-	GetHTTPListenAddress() string
-	GetHTTPHandlerPath() string
-	GetHTTPReadTimeout() time.Duration
-	GetHTTPWriteTimeout() time.Duration
+	GetProfilerHTTPListenAddress() string
+	GetProfilerHTTPReadTimeout() time.Duration
+	GetProfilerHTTPWriteTimeout() time.Duration
 
 	GetProfilerIndexPath() string
 	GetProfilerCmdLinePath() string

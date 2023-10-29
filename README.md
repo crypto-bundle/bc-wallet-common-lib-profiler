@@ -1,4 +1,4 @@
-# bc-wallet-common-lib-healthcheck
+# bc-wallet-common-lib-profiler
 
 ## Description
 

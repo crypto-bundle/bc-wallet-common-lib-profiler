@@ -1,4 +1,4 @@
-package healthcheck
+package profiler
 
 const (
 	ListenAddressTag = "healthcheck_listen_address"

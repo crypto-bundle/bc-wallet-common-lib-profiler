@@ -10,7 +10,7 @@
 * Added linter and fixed up all linter issues
 * Bump goose-migrator version
 * Removed zap.Logger dependency
-* Bump common-lib-* versions:
+* Added interface compatibility with last common-lib-* versions:
     * bc-wallet-common-lib-errors v0.0.10
     * bc-wallet-common-lib-logger v0.0.12
 
